@@ -15,25 +15,27 @@ Trabajo con datos de ventas, reservas y CRM. Construyo reportes que el equipo pu
 
 ## Análisis de datos
 
-**Siniestros viales en Buenos Aires.** En la tabla de hechos con lesiones de 2019 a 2021, la Comuna 1 tuvo el mayor conteo entre las comunas, con **2.526 registros**. El notebook muestra cómo limpié y agrupé los datos. El informe en Power BI permite explorar los indicadores por comuna y otras dimensiones.
+**Siniestros viales en Buenos Aires.** Entregué un informe en Power BI y notebooks de limpieza y exploración. La Comuna 1 tuvo el mayor conteo de la tabla de hechos con lesiones de 2019 a 2021, con **2.526 registros**. Un equipo de movilidad podría usar ese conteo para decidir qué zonas revisar primero y luego incorporar el volumen de tránsito para comparar el riesgo entre comunas.
 
 <a href="https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md"><img src="https://raw.githubusercontent.com/magneticjuan/Siniestros_Viales_BA/main/assets/borough-counts.png" width="640" alt="Registros de siniestros con lesiones por comuna. La Comuna 1 encabeza la gráfica con 2.526 registros"></a>
 
-[Análisis y metodología](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Informe en Power BI](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/Dashboard.pbix) · [Notebook de Airbnb](https://github.com/magneticjuan/Proyecto_Integrador/blob/main/EDA.ipynb)
+[Análisis y metodología](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Informe en Power BI](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/Dashboard.pbix)
+
+**Airbnb en Argentina.** Construí un informe en Power BI y un flujo en Python para anuncios, calendarios y reseñas. Una tabla intermedia quedó con **8.661.181 filas** tras unir el calendario con los anuncios y retirar las filas con datos faltantes en ese paso. Un operador de alojamientos podría comparar tarifas de propiedades similares para las mismas fechas antes de fijar su precio. [Proyecto e informe de Power BI](https://github.com/magneticjuan/Proyecto_Integrador) · [Notebook](https://github.com/magneticjuan/Proyecto_Integrador/blob/main/EDA.ipynb)
 
 ## Ingeniería de datos
 
-**Booking Funnel Lab.** Una misma consulta SQL alimenta la API local en FastAPI y genera los datos del tablero público. Puedes descargar el código, ejecutar el proceso y comparar los resultados con la demo. Todos los registros de reservas de este proyecto son ficticios.
+**Booking Funnel Lab.** Construí un tablero interactivo y una API en FastAPI que comparten el cálculo en SQL. En la cohorte ficticia de marzo se pagaron **34 de 76 cotizaciones directas (44,7 %)** y **18 de 78 provenientes de búsqueda (23,1 %)**. Un equipo comercial podría usar esa diferencia para elegir qué canal investigar primero y revisar el seguimiento de cotizaciones y el proceso de pago antes de decidir qué cambiar.
 
 <a href="https://magneticjuan.github.io/booking-funnel-lab/?lang=es"><img src="assets/booking-preview.es.png" width="640" alt="Ejemplo del embudo con 666 cotizaciones enviadas, 403 reservas confirmadas y 230 pagadas"></a>
 
 [Probar el tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Consulta SQL](https://github.com/magneticjuan/booking-funnel-lab/blob/main/sql/funnel.sql) · [Generación de datos estáticos](https://github.com/magneticjuan/booking-funnel-lab/blob/main/build_pages.py)
 
-**API de Steam.** Otro ejemplo parte de juegos y reseñas en JSON, los transforma con Python y guarda el resultado en archivos Parquet que consulta la API. [Notebook de limpieza de reseñas](https://github.com/magneticjuan/steam/blob/main/2.%20ETL%20Reviews.ipynb) · [Rutas de FastAPI](https://github.com/magneticjuan/steam/blob/main/main.py)
+**API de Steam.** Transformé datos de juegos y reseñas de JSON a tablas Parquet consultables con FastAPI. Un endpoint devuelve el porcentaje de juegos gratuitos por año y estudio. Otro devuelve títulos similares. Un estudio independiente podría usar ambos para armar una lista de juegos comparables y ver con qué frecuencia otros estudios publican títulos gratuitos. [Notebook de limpieza de reseñas](https://github.com/magneticjuan/steam/blob/main/2.%20ETL%20Reviews.ipynb) · [Rutas de FastAPI](https://github.com/magneticjuan/steam/blob/main/main.py)
 
 ## Calidad de datos
 
-¿Cómo sé si puedo confiar en un indicador de conversión? Para el embudo probé los casos que pueden cambiar el resultado, incluidos pagos repetidos, pagos fallidos y eventos posteriores al corte. El notebook de siniestros también muestra las comprobaciones de valores faltantes y duplicados antes del análisis.
+Escribí pruebas automatizadas para pagos repetidos, pagos fallidos y eventos posteriores al corte. En una prueba, varios registros de pago para la misma cotización siguen produciendo **una sola reserva pagada**. Ese control protege la tasa de conversión que usa un equipo comercial al comparar canales. El notebook de siniestros muestra cómo revisé valores faltantes y duplicados antes del análisis.
 
 <details>
 <summary>Ver qué validan las pruebas del embudo</summary>
@@ -50,10 +52,10 @@ Trabajo con datos de ventas, reservas y CRM. Construyo reportes que el equipo pu
 
 <img src="assets/salesforce.jpg" width="120" alt="Salesforce">
 
-He revisado reglas de clasificación de leads en Salesforce. El caso que construiría para el portafolio es una auditoría con datos ficticios de CRM que compare la clasificación esperada con la observada, revise duplicados y permita rastrear por qué cada lead se asignó a una cola.
+He revisado reglas de clasificación de leads en Salesforce. Un equipo de operaciones comerciales puede usar este tipo de revisión para investigar por qué un lead llegó a determinada cola y decidir qué regla ajustar. El caso público propuesto compararía las asignaciones esperadas con las observadas usando datos ficticios.
 
 ## Trabajo como CTO
 
-**Intranet.** Implementé la conversión a pesos colombianos antes de sumar ventas y pagos registrados en distintas monedas, de modo que los totales y los listados se puedan comparar en la misma moneda.
+**Intranet.** Implementé la conversión a pesos colombianos antes de sumar ventas y pagos. El tablero presenta esos totales y listados en una moneda común. Si en un período hay cotizaciones en COP y USD, un gerente comercial puede comparar la actividad en la misma unidad.
 
-**KIT.** Trabajé con el equipo de Puebliando en el catálogo bilingüe y en la integración de pagos. El constructor de itinerarios permite explorar experiencias en un mapa y armar un viaje. [Abrir el constructor en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es)
+**KIT.** Trabajé con el equipo de Puebliando en el catálogo bilingüe y en la integración de pagos. El constructor permite explorar experiencias en un mapa y agregarlas al itinerario. Un viajero que planea un fin de semana cerca de Bogotá puede usar la versión en inglés, ver dónde queda cada parada y elegir qué experiencias combinar. [Abrir el constructor en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es)
