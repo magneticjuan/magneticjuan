@@ -2,27 +2,58 @@
 
 **Analista de datos · SQL, Python y Power BI · CTO en Puebliando por Colombia**
 
-Soy analista de datos y CTO en Bogotá. Trabajo con SQL, Python y Power BI. En Puebliando por Colombia he trabajado en reportes de ventas y en una plataforma bilingüe de reservas. Aquí puedes revisar los notebooks, probar el constructor de itinerarios y ejecutar el código de un tablero de ejemplo.
+Trabajo con datos de ventas, reservas y CRM. Construyo reportes que el equipo puede usar y reviso la calidad de los datos que los alimentan. Como CTO de Puebliando por Colombia he trabajado en el tablero comercial interno y en la plataforma pública de reservas.
 
-[Ver un análisis](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Probar el tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Abrir el producto en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es) · [English](README.md)
+[Ver un análisis](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Probar mi tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Abrir el producto en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es) · [English](README.md)
 
-## Proyectos destacados
+<a href="https://github.com/magneticjuan/steam/blob/main/main.py"><img src="assets/python.svg" width="100" height="30" alt="Código de la API en Python"></a>
+<a href="https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/3.%20EDA.ipynb"><img src="assets/jupyter.svg" width="105" height="30" alt="Notebook de análisis en Jupyter"></a>
+<a href="https://github.com/magneticjuan/booking-funnel-lab/blob/main/sql/funnel.sql"><img src="assets/sqlite.svg" width="102" height="30" alt="Consulta del embudo en SQLite"></a>
+<a href="https://github.com/magneticjuan/booking-funnel-lab/blob/main/app.py"><img src="assets/fastapi.svg" width="110" height="30" alt="Implementación en FastAPI"></a>
 
-### Siniestros viales en Buenos Aires · Python y Power BI
+[Análisis de datos](#análisis-de-datos) · [Ingeniería de datos](#ingeniería-de-datos) · [Calidad de datos](#calidad-de-datos) · [Salesforce CRM](#salesforce-crm)
 
-Limpié y exploré datos de siniestros viales y usé Power BI para comparar la distribución de los registros y hacer seguimiento a indicadores de seguridad vial. En la tabla de hechos con lesiones de 2019 a 2021, la Comuna 1 tuvo el mayor conteo entre las comunas, con **2.526 registros**. [Ver el análisis y la gráfica](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Archivo de Power BI](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/Dashboard.pbix)
+## Análisis de datos
 
-### De la cotización a la reserva pagada · SQL y FastAPI
+**Siniestros viales en Buenos Aires.** En la tabla de hechos con lesiones de 2019 a 2021, la Comuna 1 tuvo el mayor conteo entre las comunas, con **2.526 registros**. El notebook muestra cómo limpié y agrupé los datos. El informe en Power BI permite explorar los indicadores por comuna y otras dimensiones.
 
-Para el tablero comercial interno de Puebliando implementé la conversión a pesos colombianos antes de sumar ventas y pagos registrados en distintas monedas. Así, los totales y los listados se pueden comparar en la misma moneda.
+<a href="https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md"><img src="https://raw.githubusercontent.com/magneticjuan/Siniestros_Viales_BA/main/assets/borough-counts.png" width="640" alt="Registros de siniestros con lesiones por comuna. La Comuna 1 encabeza la gráfica con 2.526 registros"></a>
 
-Construí una muestra pública con datos ficticios para enseñar cómo defino una cohorte de cotizaciones y calculo la conversión cuando hay registros repetidos de pago. Puedes revisar la interfaz, las consultas y la API, y ejecutarlas en local. [Probar el tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Revisar el código](https://github.com/magneticjuan/booking-funnel-lab/blob/main/README.es.md)
+[Análisis y metodología](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Informe en Power BI](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/Dashboard.pbix) · [Notebook de Airbnb](https://github.com/magneticjuan/Proyecto_Integrador/blob/main/EDA.ipynb)
 
-### KIT · Plataforma de reservas para viajeros
+## Ingeniería de datos
 
-Trabajé con el equipo de Puebliando en el catálogo bilingüe y la integración de pagos. En el constructor de itinerarios puedes explorar experiencias en el mapa y armar un viaje. [Abrir el constructor en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es)
+**Booking Funnel Lab.** Una misma consulta SQL alimenta la API local en FastAPI y genera los datos del tablero público. Puedes descargar el código, ejecutar el proceso y comparar los resultados con la demo. Todos los registros de reservas de este proyecto son ficticios.
 
-### Más código y análisis
+<a href="https://magneticjuan.github.io/booking-funnel-lab/?lang=es"><img src="assets/booking-preview.es.png" width="640" alt="Ejemplo del embudo con 666 cotizaciones enviadas, 403 reservas confirmadas y 230 pagadas"></a>
 
-- **Steam.** Una API para consultar juegos y reseñas. [Ver las rutas de FastAPI](https://github.com/magneticjuan/steam/blob/main/main.py)
-- **Airbnb en Argentina.** Proyecto formativo de Henry que conecta un notebook de exploración en Python con un informe en Power BI. [Notebook](https://github.com/magneticjuan/Proyecto_Integrador/blob/main/EDA.ipynb) · [Archivo de Power BI](https://github.com/magneticjuan/Proyecto_Integrador/blob/main/Dashboard.pbix)
+[Probar el tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Consulta SQL](https://github.com/magneticjuan/booking-funnel-lab/blob/main/sql/funnel.sql) · [Generación de datos estáticos](https://github.com/magneticjuan/booking-funnel-lab/blob/main/build_pages.py)
+
+**API de Steam.** Otro ejemplo parte de juegos y reseñas en JSON, los transforma con Python y guarda el resultado en archivos Parquet que consulta la API. [Notebook de limpieza de reseñas](https://github.com/magneticjuan/steam/blob/main/2.%20ETL%20Reviews.ipynb) · [Rutas de FastAPI](https://github.com/magneticjuan/steam/blob/main/main.py)
+
+## Calidad de datos
+
+¿Cómo sé si puedo confiar en un indicador de conversión? Para el embudo probé los casos que pueden cambiar el resultado, incluidos pagos repetidos, pagos fallidos y eventos posteriores al corte. El notebook de siniestros también muestra las comprobaciones de valores faltantes y duplicados antes del análisis.
+
+<details>
+<summary>Ver qué validan las pruebas del embudo</summary>
+
+- Varios registros válidos de pago para una cotización cuentan como una sola reserva pagada.
+- Los pagos fallidos, los anteriores a la confirmación y los eventos posteriores al corte quedan fuera del conteo de pagos.
+- Una cohorte vacía tiene conteos de cero y conversión indefinida. Los datos publicados deben coincidir con la API para cada período disponible.
+
+</details>
+
+[Leer las pruebas automatizadas](https://github.com/magneticjuan/booking-funnel-lab/blob/main/tests/test_funnel.py) · [Ver las comprobaciones en Jupyter](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/3.%20EDA.ipynb)
+
+## Salesforce CRM
+
+<img src="assets/salesforce.jpg" width="120" alt="Salesforce">
+
+He revisado reglas de clasificación de leads en Salesforce. El caso que construiría para el portafolio es una auditoría con datos ficticios de CRM que compare la clasificación esperada con la observada, revise duplicados y permita rastrear por qué cada lead se asignó a una cola.
+
+## Trabajo como CTO
+
+**Intranet.** Implementé la conversión a pesos colombianos antes de sumar ventas y pagos registrados en distintas monedas, de modo que los totales y los listados se puedan comparar en la misma moneda.
+
+**KIT.** Trabajé con el equipo de Puebliando en el catálogo bilingüe y en la integración de pagos. El constructor de itinerarios permite explorar experiencias en un mapa y armar un viaje. [Abrir el constructor en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es)
