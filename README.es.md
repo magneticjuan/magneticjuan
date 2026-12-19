@@ -1,10 +1,12 @@
 # Juan Sebastián Maldonado
 
+<a href="https://github.com/magneticjuan"><img src="assets/read-in-english.svg" width="142" height="42" alt="Read in English"></a>
+
 **Analista de datos · SQL, Python y Power BI · CTO en Puebliando por Colombia**
 
 Trabajo con datos de ventas, reservas y CRM. Construyo reportes que el equipo puede usar y reviso la calidad de los datos que los alimentan. Como CTO de Puebliando por Colombia he trabajado en el tablero comercial interno y en la plataforma pública de reservas.
 
-[Ver un análisis](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Probar mi tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Abrir el producto en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es) · [English](README.md)
+[Ver un análisis](https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/README.es.md) · [Probar mi tablero](https://magneticjuan.github.io/booking-funnel-lab/?lang=es) · [Abrir el producto en producción](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=es)
 
 <a href="https://github.com/magneticjuan/steam/blob/main/main.py"><img src="assets/python.svg" width="100" height="30" alt="Código de la API en Python"></a>
 <a href="https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/3.%20EDA.ipynb"><img src="assets/jupyter.svg" width="105" height="30" alt="Notebook de análisis en Jupyter"></a>

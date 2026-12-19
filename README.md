@@ -1,10 +1,12 @@
 # Juan Sebastián Maldonado
 
+<a href="README.es.md"><img src="assets/read-in-spanish.svg" width="142" height="42" alt="Leer en español"></a>
+
 **Data Analyst · SQL, Python & Power BI · CTO at Puebliando por Colombia**
 
 I work with data from sales, reservations and CRM. I build reports people can use and check the data behind them. As CTO at Puebliando por Colombia, I’ve worked on the internal sales dashboard and the public booking platform.
 
-[Explore an analysis](https://github.com/magneticjuan/Siniestros_Viales_BA) · [Try my dashboard](https://magneticjuan.github.io/booking-funnel-lab/) · [Open a live product](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=en) · [Español](README.es.md)
+[Explore an analysis](https://github.com/magneticjuan/Siniestros_Viales_BA) · [Try my dashboard](https://magneticjuan.github.io/booking-funnel-lab/) · [Open a live product](https://www.puebliandoporcolombia.net/arma-tu-experiencia?idioma=en)
 
 <a href="https://github.com/magneticjuan/steam/blob/main/main.py"><img src="assets/python.svg" width="100" height="30" alt="Python API code"></a>
 <a href="https://github.com/magneticjuan/Siniestros_Viales_BA/blob/main/3.%20EDA.ipynb"><img src="assets/jupyter.svg" width="105" height="30" alt="Jupyter analysis notebook"></a>
